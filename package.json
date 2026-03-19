@@ -1,0 +1,46 @@
+{
+  "name": "polymarket-arb-bot",
+  "version": "1.2.0",
+  "description": "Arbitrage bot that uses Kalshi as price oracle to identify mispriced markets on Polymarket",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "lint": "eslint src tests --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "axios-retry": "^4.0.0",
+    "dotenv": "^16.4.1",
+    "p-limit": "^5.0.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^20.11.5",
+    "@typescript-eslint/eslint-plugin": "^6.19.1",
+    "@typescript-eslint/parser": "^6.19.1",
+    "@vitest/coverage-v8": "^1.2.2",
+    "eslint": "^8.56.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.2"
+  },
+  "keywords": [
+    "polymarket",
+    "kalshi",
+    "arbitrage",
+    "prediction-markets",
+    "typescript",
+    "trading-bot"
+  ],
+  "author": "Ahmad Noor Ahmad",
+  "license": "MIT"
+}
